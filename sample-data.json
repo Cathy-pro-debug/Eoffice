@@ -1,0 +1,42 @@
+[
+  {
+    "office": "Collectorate",
+    "level": "District",
+    "created": 2200,
+    "disposed": 1750,
+    "pending": 450,
+    "pending7": 270,
+    "pending15": 150,
+    "pending30": 70
+  },
+  {
+    "office": "District Agriculture Office",
+    "level": "District",
+    "created": 1200,
+    "disposed": 900,
+    "pending": 300,
+    "pending7": 170,
+    "pending15": 95,
+    "pending30": 40
+  },
+  {
+    "office": "Anantapur Mandal Office",
+    "level": "Mandal",
+    "created": 850,
+    "disposed": 610,
+    "pending": 240,
+    "pending7": 140,
+    "pending15": 75,
+    "pending30": 30
+  },
+  {
+    "office": "Gooty Mandal Office",
+    "level": "Mandal",
+    "created": 720,
+    "disposed": 530,
+    "pending": 190,
+    "pending7": 110,
+    "pending15": 65,
+    "pending30": 25
+  }
+]
